@@ -36,8 +36,7 @@ See [problems.md](problems.md) for this week's challenges.
 
 - [Two Pointers Template](../../templates/two-pointers-template.md)
 - [Solution Approaches](solutions/)
-- [Community Solutions](community-solutions/)
-- [Explanations](explanations/)
+- [Explanations](explanations.md)
 
 ## Tips
 

@@ -24,6 +24,25 @@ The two pointers technique is a powerful approach for solving array and string p
 - Detect cycles, find middle element
 - Common in linked list problems
 
+
+**For both pointers to start at the beginning of a structure Or both start at the same node in a linked list is valid in some problems**
+
+Common examples:
+- Fast & Slow Pointer (Same Start)
+
+**Used for:**
+
+- Detecting cycles (Floyd’s Cycle Detection)
+- Finding the middle of a linked list
+
+Why it works:
+
+- fast moves faster than slow
+
+The difference in speed creates the needed separation
+
+`Two pointers don’t mean “opposite ends” — it means two references moving with purpose.`
+
 ### Time and Space Complexity
 - Time: O(n) in most cases
 - Space: O(1) - constant space
